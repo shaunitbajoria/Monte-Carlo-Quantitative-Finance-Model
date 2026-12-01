@@ -117,7 +117,7 @@ P(up) = 54.2%    P(loss) = 45.8%
 
 ```text
 .
-├── model.py              # End-to-end data → simulation → charts → probabilities
+├── MC_model.py           # End-to-end data → simulation → charts → probabilities
 ├── .env.example          # Template for your FMP API key
 ├── .env                  # Your real key (local only; gitignored)
 ├── .gitignore            # Keeps secrets and junk out of git
@@ -163,7 +163,7 @@ The real key stays in `.env`, which is listed in `.gitignore`, so it is not uplo
 ### Run
 
 ```bash
-python model.py
+python MC_model.py
 ```
 
 ---

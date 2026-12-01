@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 
 load_dotenv()  # loads FMP_API_KEY from a local .env file (not committed to git)
 
-API_KEY = os.getenv("FMP_API_KEY")
+API_KEY = os.getenv("FMP_API_KEY") # get your own API key if you don't have one, you can get one from https://financialmodelingprep.com/developer/docs
 if not API_KEY:
     raise SystemExit(
         "Missing FMP_API_KEY. Copy .env.example to .env and add your key."
